@@ -36,4 +36,4 @@ If you have additional time after completing mentioned requirements you can also
 
 * Refactor the code to make it more readable, maintainable and with a better performance, 
 use this time to show us what you know and was not asked during the interview, 
-you can use flows, coroutines, MVP, MVI, etc..
+you can use flows, coroutines, MVP, MVI, etc..2025-09-17 12:20:16.145255 - [Project 345] perf: Optimize location lookup performance
