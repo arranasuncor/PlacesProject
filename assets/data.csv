@@ -5,3 +5,4 @@
 2025-09-24 10:45:39.145255 - [Project 345] test: Add dataset import test cases
 2025-09-26 08:36:48.145255 - [Project 345] feat: Add support for processing new place entries
 2025-09-27 05:10:09.145255 - [Project 345] feat: Add region filtering feature
+2025-09-30 08:04:41.145255 - [Project 345] chore: Remove deprecated helpers
