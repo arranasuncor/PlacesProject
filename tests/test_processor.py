@@ -2,3 +2,4 @@
 2025-09-19 17:22:40.145255 - [Project 345] build: Adjust dependencies
 2025-09-20 06:37:12.145255 - [Project 345] test: Add dataset import test cases
 2025-09-25 16:11:24.145255 - [Project 345] feat: Implement location metadata parser
+2025-10-01 16:01:21.145255 - [Project 345] refactor: Restructure folder layout for clarity
