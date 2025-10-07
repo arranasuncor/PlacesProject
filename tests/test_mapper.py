@@ -12,3 +12,4 @@
 2025-09-30 07:08:36.145255 - [Project 345] test: Improve unit test coverage for mappings
 2025-10-03 04:22:04.145255 - [Project 345] docs: Add usage examples for new APIs
 2025-10-07 10:31:21.145255 - [Project 345] chore: Update config defaults
+2025-10-07 14:57:19.145255 - [Project 345] chore: Remove deprecated helpers
