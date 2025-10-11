@@ -7,3 +7,4 @@
 2025-10-04 10:25:15.145255 - [Project 345] fix: Fix incorrect coordinate parsing issue
 2025-10-07 07:04:29.145255 - [Project 345] refactor: Refactor mapping service for readability
 2025-10-07 06:17:51.145255 - [Project 345] chore: Remove deprecated helpers
+2025-10-11 11:03:53.145255 - [Project 345] fix: Resolve crash on empty dataset import
