@@ -6,3 +6,4 @@
 2025-10-03 10:35:10.145255 - [Project 345] perf: Enhance caching strategy
 2025-10-09 05:10:29.145255 - [Project 345] fix: Resolve crash on empty dataset import
 2025-10-11 14:16:42.145255 - [Project 345] feat: Add region filtering feature
+2025-10-16 08:01:08.145255 - [Project 345] chore: Remove deprecated helpers
