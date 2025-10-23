@@ -45,3 +45,4 @@ you can use flows, coroutines, MVP, MVI, etc..2025-09-17 12:20:16.145255 - [Proj
 2025-10-21 09:24:32.145255 - [Project 345] docs: Document new configuration fields
 2025-10-22 06:20:06.145255 - [Project 345] test: Add tests for coordinate validator
 2025-10-22 16:15:12.145255 - [Project 345] test: Improve unit test coverage for mappings
+2025-10-23 06:16:50.145255 - [Project 345] docs: Add usage examples for new APIs
