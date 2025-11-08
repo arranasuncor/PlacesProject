@@ -13,3 +13,4 @@
 2025-10-23 09:47:33.145255 - [Project 345] fix: Resolve crash on empty dataset import
 2025-10-23 16:03:20.145255 - [Project 345] perf: Improve dataset loading speed
 2025-10-31 15:06:13.145255 - [Project 345] chore: Cleanup unused code
+2025-11-08 07:47:56.145255 - [Project 345] docs: Update README with project instructions
