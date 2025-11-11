@@ -52,3 +52,4 @@ you can use flows, coroutines, MVP, MVI, etc..2025-09-17 12:20:16.145255 - [Proj
 2025-11-04 13:45:05.145255 - [Project 345] perf: Optimize location lookup performance
 2025-11-05 13:12:36.145255 - [Project 345] chore: Cleanup unused code
 2025-11-08 07:27:44.145255 - [Project 345] docs: Document new configuration fields
+2025-11-11 11:14:55.145255 - [Project 345] docs: Add usage examples for new APIs
