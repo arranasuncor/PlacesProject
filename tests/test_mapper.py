@@ -28,3 +28,4 @@
 2025-11-05 10:18:52.145255 - [Project 345] docs: Improve documentation for data pipeline
 2025-11-08 14:27:26.145255 - [Project 345] chore: Update config defaults
 2025-11-11 14:37:37.145255 - [Project 345] feat: Add region filtering feature
+2025-11-11 07:18:09.145255 - [Project 345] chore: Remove deprecated helpers
