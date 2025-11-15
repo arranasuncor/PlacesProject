@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Contains",
+    "difficulty": 1,
+    "categories": ["algorithms"],
+    "expectedTime": 15,
+    "branch": "contains",
+    "branchSolved": "contains"
+  },
+  {
+    "title": "Groups",
+    "difficulty": 1,
+    "categories": ["algorithms"],
+    "expectedTime": 15,
+    "branch": "Groups",
+    "branchSolved": "Groups"
+  },
+  {
+    "title": "MapDrawing",
+    "difficulty": 1,
+    "categories": ["ui", "algorithms"],
+    "expectedTime": 15,
+    "branch": "MapDrawing",
+    "branchSolved": "MapDrawing"
+  }
+]

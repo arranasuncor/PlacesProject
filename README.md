@@ -1,0 +1,39 @@
+# Places Project
+
+Welcome to the Places Project, this project is a simple app that allows you to add places to a list
+and filter them by name, and remove them, remember that during this interview you should always:
+
+- Ask questions if you don't understand the requirements.
+- Communicate your thoughts and ideas to your interviewer.
+- Use the tools you are most comfortable with.
+- Don't worry about making mistakes, we are here to learn and improve.
+- Have fun!
+
+Your mission if you choose to accept it is:
+
+1. Make the app able to run
+    Current behavior: App Crashes immediately
+    Expected behavior: Debug, find and  fix the crash
+
+2. The filter feature should always show the place list if nothing is typed.
+    Current behavior: When the App starts the list is empty
+    Expected behavior: When the App starts or when the filter input is empty
+        you must see the default places
+
+3. The add place feature should only allow to save when the place name is not empty.
+    Current behavior: When click in Add Place and the input is empty, a new empty place is created
+    Expected behavior: Restrict adding a new place if the place input is empty.
+
+4. The filter feature should be able to filter the places list when something is typed.
+    Current behavior: Filter is not working, if I type Paris I can see all the elements but Paris
+    Expected behavior: When you filter a place, you must the all the elements that contains the filter work
+
+5. The delete feature should be able to delete a place from the list and refresh the view.
+    Current behavior: Clicking in delete does nothing
+    Expected behavior: Click in delete must remove the element and update the UI
+
+If you have additional time after completing mentioned requirements you can also do the following:
+
+* Refactor the code to make it more readable, maintainable and with a better performance, 
+use this time to show us what you know and was not asked during the interview, 
+you can use flows, coroutines, MVP, MVI, etc..
